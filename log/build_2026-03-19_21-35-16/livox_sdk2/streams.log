@@ -1,0 +1,54 @@
+[0.429s] Invoking command in '/home/ek/robospace/build/livox_sdk2': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/Livox-SDK2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_sdk2
+[0.525s] -- The C compiler identification is GNU 11.4.0
+[0.623s] -- The CXX compiler identification is GNU 11.4.0
+[0.636s] -- Detecting C compiler ABI info
+[0.749s] -- Detecting C compiler ABI info - done
+[0.762s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.762s] -- Detecting C compile features
+[0.763s] -- Detecting C compile features - done
+[0.769s] -- Detecting CXX compiler ABI info
+[0.902s] -- Detecting CXX compiler ABI info - done
+[0.916s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.917s] -- Detecting CXX compile features
+[0.918s] -- Detecting CXX compile features - done
+[0.919s] -- main project dir: /home/ek/robospace/src/Livox-SDK2
+[0.921s] -- main project dir: /home/ek/robospace/src/Livox-SDK2/samples
+[0.924s] -- Configuring done
+[0.961s] -- Generating done
+[0.963s] [33mCMake Warning:
+[0.964s]   Manually-specified variables were not used by the project:
+[0.964s] 
+[0.964s]     HUMBLE_ROS
+[0.964s]     PYTHON_EXECUTABLE
+[0.964s]     Python3_EXECUTABLE
+[0.964s]     ROS_EDITION
+[0.964s] 
+[0.964s] [0m
+[0.969s] -- Build files have been written to: /home/ek/robospace/build/livox_sdk2
+[0.974s] Invoked command in '/home/ek/robospace/build/livox_sdk2' returned '0': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/Livox-SDK2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_sdk2
+[0.977s] Invoking command in '/home/ek/robospace/build/livox_sdk2': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_sdk2 -- -j20 -l20
+[1.063s] [35m[1mConsolidate compiler generated dependencies of target livox_lidar_sdk_static[0m
+[1.063s] [35m[1mConsolidate compiler generated dependencies of target livox_lidar_sdk_shared[0m
+[1.142s] [ 84%] Built target livox_lidar_sdk_static
+[1.142s] [ 84%] Built target livox_lidar_sdk_shared
+[1.165s] [35m[1mConsolidate compiler generated dependencies of target logger[0m
+[1.165s] [35m[1mConsolidate compiler generated dependencies of target livox_lidar_rmc_time_sync[0m
+[1.166s] [35m[1mConsolidate compiler generated dependencies of target livox_lidar_quick_start[0m
+[1.167s] [35m[1mConsolidate compiler generated dependencies of target multi_lidars_upgrade[0m
+[1.168s] [35m[1mConsolidate compiler generated dependencies of target debug_point_cloud[0m
+[1.168s] [35m[1mConsolidate compiler generated dependencies of target lidar_cmd_observer[0m
+[1.195s] [ 86%] Built target multi_lidars_upgrade
+[1.196s] [ 89%] Built target logger
+[1.196s] [ 91%] Built target debug_point_cloud
+[1.197s] [ 93%] Built target livox_lidar_quick_start
+[1.199s] [ 97%] Built target livox_lidar_rmc_time_sync
+[1.200s] [100%] Built target lidar_cmd_observer
+[1.230s] Invoked command in '/home/ek/robospace/build/livox_sdk2' returned '0': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_sdk2 -- -j20 -l20
+[1.251s] Invoking command in '/home/ek/robospace/build/livox_sdk2': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_sdk2
+[1.263s] -- Install configuration: ""
+[1.264s] -- Up-to-date: /home/ek/robospace/install/livox_sdk2/lib/liblivox_lidar_sdk_static.a
+[1.264s] -- Up-to-date: /home/ek/robospace/install/livox_sdk2/include/livox_lidar_def.h
+[1.264s] -- Up-to-date: /home/ek/robospace/install/livox_sdk2/include/livox_lidar_api.h
+[1.264s] -- Up-to-date: /home/ek/robospace/install/livox_sdk2/include/livox_lidar_cfg.h
+[1.265s] -- Up-to-date: /home/ek/robospace/install/livox_sdk2/lib/liblivox_lidar_sdk_shared.so
+[1.269s] Invoked command in '/home/ek/robospace/build/livox_sdk2' returned '0': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_sdk2

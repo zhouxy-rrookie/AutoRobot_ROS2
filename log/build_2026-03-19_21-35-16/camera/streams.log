@@ -1,0 +1,20 @@
+[1.216s] Invoking command in '/home/ek/robospace/src/camera': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/ek/robospace/build/camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera build --build-base /home/ek/robospace/build/camera/build install --record /home/ek/robospace/build/camera/install.log --single-version-externally-managed install_data
+[1.601s] running egg_info
+[1.602s] writing ../../build/camera/camera.egg-info/PKG-INFO
+[1.602s] writing dependency_links to ../../build/camera/camera.egg-info/dependency_links.txt
+[1.602s] writing entry points to ../../build/camera/camera.egg-info/entry_points.txt
+[1.603s] writing requirements to ../../build/camera/camera.egg-info/requires.txt
+[1.603s] writing top-level names to ../../build/camera/camera.egg-info/top_level.txt
+[1.605s] reading manifest file '../../build/camera/camera.egg-info/SOURCES.txt'
+[1.607s] writing manifest file '../../build/camera/camera.egg-info/SOURCES.txt'
+[1.607s] running build
+[1.607s] running build_py
+[1.607s] running install
+[1.607s] running install_lib
+[1.609s] running install_data
+[1.609s] running install_egg_info
+[1.612s] removing '/home/ek/robospace/install/camera/lib/python3.10/site-packages/camera-0.0.1-py3.10.egg-info' (and everything under it)
+[1.612s] Copying ../../build/camera/camera.egg-info to /home/ek/robospace/install/camera/lib/python3.10/site-packages/camera-0.0.1-py3.10.egg-info
+[1.613s] running install_scripts
+[1.647s] writing list of installed files to '/home/ek/robospace/build/camera/install.log'
+[1.686s] Invoked command in '/home/ek/robospace/src/camera' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/ek/robospace/build/camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera build --build-base /home/ek/robospace/build/camera/build install --record /home/ek/robospace/build/camera/install.log --single-version-externally-managed install_data

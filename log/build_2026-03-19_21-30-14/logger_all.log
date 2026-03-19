@@ -1,0 +1,685 @@
+[0.147s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--cmake-clean-cache', '--cmake-args', '-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']
+[0.147s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=True, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x769751b71d50>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x769751c6b250>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x769751c6b250>>)
+[0.403s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.403s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.403s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.403s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.403s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.403s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.403s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ek/robospace'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.431s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.432s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extensions ['ignore', 'ignore_ament_install']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'ignore'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'ignore_ament_install'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extensions ['colcon_pkg']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'colcon_pkg'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extensions ['colcon_meta']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'colcon_meta'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extensions ['ros']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'ros'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extensions ['cmake', 'python']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'cmake'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'python'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extensions ['python_setup_py']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install) by extension 'python_setup_py'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extensions ['ignore', 'ignore_ament_install']
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'ignore'
+[0.433s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'ignore_ament_install'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extensions ['colcon_pkg']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'colcon_pkg'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extensions ['colcon_meta']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'colcon_meta'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extensions ['ros']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'ros'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extensions ['cmake', 'python']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'cmake'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'python'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extensions ['python_setup_py']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/include) by extension 'python_setup_py'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extensions ['ignore', 'ignore_ament_install']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'ignore'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'ignore_ament_install'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extensions ['colcon_pkg']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'colcon_pkg'
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extensions ['colcon_meta']
+[0.434s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'colcon_meta'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extensions ['ros']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'ros'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extensions ['cmake', 'python']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'cmake'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'python'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extensions ['python_setup_py']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(livox_sdk2_install/lib) by extension 'python_setup_py'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extensions ['ignore', 'ignore_ament_install']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'ignore'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'ignore_ament_install'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extensions ['ros']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'ros'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extensions ['cmake', 'python']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'cmake'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'python'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extensions ['python_setup_py']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2) by extension 'python_setup_py'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extensions ['ignore', 'ignore_ament_install']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extension 'ignore'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extension 'ignore_ament_install'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extensions ['colcon_pkg']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extension 'colcon_pkg'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extensions ['colcon_meta']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extension 'colcon_meta'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extensions ['ros']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/fastlio2) by extension 'ros'
+[0.442s] DEBUG:colcon.colcon_core.package_identification:Package 'src/FASTLIO2_ROS2/fastlio2' with type 'ros.ament_cmake' and name 'fastlio2'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extensions ['ignore', 'ignore_ament_install']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extension 'ignore'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extension 'ignore_ament_install'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extensions ['colcon_pkg']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extension 'colcon_pkg'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extensions ['colcon_meta']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extension 'colcon_meta'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extensions ['ros']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/hba) by extension 'ros'
+[0.444s] DEBUG:colcon.colcon_core.package_identification:Package 'src/FASTLIO2_ROS2/hba' with type 'ros.ament_cmake' and name 'hba'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extensions ['ignore', 'ignore_ament_install']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extension 'ignore'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extension 'ignore_ament_install'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extensions ['colcon_pkg']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extension 'colcon_pkg'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extensions ['colcon_meta']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extension 'colcon_meta'
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extensions ['ros']
+[0.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/interface) by extension 'ros'
+[0.445s] DEBUG:colcon.colcon_core.package_identification:Package 'src/FASTLIO2_ROS2/interface' with type 'ros.ament_cmake' and name 'interface'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extensions ['ignore', 'ignore_ament_install']
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extension 'ignore'
+[0.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extension 'ignore_ament_install'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extensions ['colcon_pkg']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extension 'colcon_pkg'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extensions ['colcon_meta']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extension 'colcon_meta'
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extensions ['ros']
+[0.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/localizer) by extension 'ros'
+[0.447s] DEBUG:colcon.colcon_core.package_identification:Package 'src/FASTLIO2_ROS2/localizer' with type 'ros.ament_cmake' and name 'localizer'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extensions ['ignore', 'ignore_ament_install']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extension 'ignore'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extension 'ignore_ament_install'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extensions ['colcon_pkg']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extension 'colcon_pkg'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extensions ['colcon_meta']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extension 'colcon_meta'
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extensions ['ros']
+[0.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/FASTLIO2_ROS2/pgo) by extension 'ros'
+[0.449s] DEBUG:colcon.colcon_core.package_identification:Package 'src/FASTLIO2_ROS2/pgo' with type 'ros.ament_cmake' and name 'pgo'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extensions ['ignore', 'ignore_ament_install']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'ignore'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'ignore_ament_install'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extensions ['colcon_pkg']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'colcon_pkg'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extensions ['colcon_meta']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'colcon_meta'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extensions ['ros']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'ros'
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extensions ['cmake', 'python']
+[0.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'cmake'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/Livox-SDK2) by extension 'python'
+[0.454s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Livox-SDK2' with type 'cmake' and name 'livox_sdk2'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extensions ['ignore', 'ignore_ament_install']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extension 'ignore_ament_install'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extensions ['colcon_pkg']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extension 'colcon_pkg'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extensions ['colcon_meta']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extension 'colcon_meta'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extensions ['ros']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera) by extension 'ros'
+[0.456s] DEBUG:colcon.colcon_core.package_identification:Package 'src/camera' with type 'ros.ament_python' and name 'camera'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore_ament_install'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['colcon_pkg']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'colcon_pkg'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['colcon_meta']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'colcon_meta'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ros']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ros'
+[0.458s] DEBUG:colcon.colcon_core.package_identification:Package 'src/livox_ros_driver2' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extensions ['ignore', 'ignore_ament_install']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extension 'ignore'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extension 'ignore_ament_install'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extensions ['ros']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/mid360) by extension 'ros'
+[0.460s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mid360' with type 'ros.ament_python' and name 'mid360'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['ignore', 'ignore_ament_install']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'ignore'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'ignore_ament_install'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['colcon_pkg']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'colcon_pkg'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['colcon_meta']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'colcon_meta'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['ros']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'ros'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['cmake', 'python']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'cmake'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'python'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['python_setup_py']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'python_setup_py'
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.493s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.493s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.494s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/pgo' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/mid360' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/localizer' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/fastlio2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/livox_ros_driver2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/hba' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/interface' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ek/robospace/install/camera' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ek/robospace/install/pgo' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ek/robospace/install/localizer' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ek/robospace/install/fastlio2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ek/robospace/install/livox_ros_driver2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ek/robospace/install/hba' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.495s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ek/robospace/install/interface' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.496s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/ek/robospace/install
+[0.498s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 362 installed packages in /opt/ros/humble
+[0.500s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'cmake_target' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'cmake_clean_cache' from command line to 'True'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'cmake_clean_first' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'cmake_force_configure' from command line to 'False'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'ament_cmake_args' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'catkin_cmake_args' from command line to 'None'
+[0.557s] Level 5:colcon.colcon_core.verb:set package 'camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.557s] DEBUG:colcon.colcon_core.verb:Building package 'camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/camera', 'merge_install': False, 'path': '/home/ek/robospace/src/camera', 'symlink_install': False, 'test_result_base': None}
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_target' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_clean_cache' from command line to 'True'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.558s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.558s] DEBUG:colcon.colcon_core.verb:Building package 'interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/interface', 'merge_install': False, 'path': '/home/ek/robospace/src/FASTLIO2_ROS2/interface', 'symlink_install': False, 'test_result_base': None}
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_cache' from command line to 'True'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_first' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_force_configure' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'ament_cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.559s] DEBUG:colcon.colcon_core.verb:Building package 'livox_ros_driver2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/livox_ros_driver2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/livox_ros_driver2', 'merge_install': False, 'path': '/home/ek/robospace/src/livox_ros_driver2', 'symlink_install': False, 'test_result_base': None}
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_target' from command line to 'None'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_clean_cache' from command line to 'True'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_clean_first' from command line to 'False'
+[0.559s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'cmake_force_configure' from command line to 'False'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'ament_cmake_args' from command line to 'None'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'livox_sdk2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.560s] DEBUG:colcon.colcon_core.verb:Building package 'livox_sdk2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/livox_sdk2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/livox_sdk2', 'merge_install': False, 'path': '/home/ek/robospace/src/Livox-SDK2', 'symlink_install': False, 'test_result_base': None}
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_target' from command line to 'None'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_clean_cache' from command line to 'True'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_clean_first' from command line to 'False'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_force_configure' from command line to 'False'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'ament_cmake_args' from command line to 'None'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.560s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.560s] DEBUG:colcon.colcon_core.verb:Building package 'fastlio2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/fastlio2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/fastlio2', 'merge_install': False, 'path': '/home/ek/robospace/src/FASTLIO2_ROS2/fastlio2', 'symlink_install': False, 'test_result_base': None}
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_target' from command line to 'None'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_clean_cache' from command line to 'True'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_clean_first' from command line to 'False'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_force_configure' from command line to 'False'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'ament_cmake_args' from command line to 'None'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'catkin_cmake_args' from command line to 'None'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.561s] DEBUG:colcon.colcon_core.verb:Building package 'hba' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/hba', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/hba', 'merge_install': False, 'path': '/home/ek/robospace/src/FASTLIO2_ROS2/hba', 'symlink_install': False, 'test_result_base': None}
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.561s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_target' from command line to 'None'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_clean_cache' from command line to 'True'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_clean_first' from command line to 'False'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_force_configure' from command line to 'False'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'ament_cmake_args' from command line to 'None'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'catkin_cmake_args' from command line to 'None'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.562s] DEBUG:colcon.colcon_core.verb:Building package 'localizer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/localizer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/localizer', 'merge_install': False, 'path': '/home/ek/robospace/src/FASTLIO2_ROS2/localizer', 'symlink_install': False, 'test_result_base': None}
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_target' from command line to 'None'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_clean_cache' from command line to 'True'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_clean_first' from command line to 'False'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_force_configure' from command line to 'False'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'ament_cmake_args' from command line to 'None'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.562s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.562s] DEBUG:colcon.colcon_core.verb:Building package 'pgo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/pgo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/pgo', 'merge_install': False, 'path': '/home/ek/robospace/src/FASTLIO2_ROS2/pgo', 'symlink_install': False, 'test_result_base': None}
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3']'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'cmake_target' from command line to 'None'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'cmake_clean_cache' from command line to 'True'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'cmake_clean_first' from command line to 'False'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'cmake_force_configure' from command line to 'False'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'ament_cmake_args' from command line to 'None'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'catkin_cmake_args' from command line to 'None'
+[0.563s] Level 5:colcon.colcon_core.verb:set package 'mid360' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.563s] DEBUG:colcon.colcon_core.verb:Building package 'mid360' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ek/robospace/build/mid360', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DHUMBLE_ROS=humble', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3'], 'cmake_clean_cache': True, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ek/robospace/install/mid360', 'merge_install': False, 'path': '/home/ek/robospace/src/mid360', 'symlink_install': False, 'test_result_base': None}
+[0.563s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.565s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.565s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ek/robospace/src/FASTLIO2_ROS2/interface' with build type 'ament_cmake'
+[0.566s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/FASTLIO2_ROS2/interface'
+[0.568s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.569s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.569s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.573s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ek/robospace/src/livox_ros_driver2' with build type 'ament_cmake'
+[0.573s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/livox_ros_driver2'
+[0.574s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.574s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.578s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ek/robospace/src/camera' with build type 'ament_python'
+[0.578s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera', 'ament_prefix_path')
+[0.579s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/camera/share/camera/hook/ament_prefix_path.ps1'
+[0.580s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/camera/share/camera/hook/ament_prefix_path.dsv'
+[0.580s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/camera/share/camera/hook/ament_prefix_path.sh'
+[0.581s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.581s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.586s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/Livox-SDK2'
+[0.586s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.586s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.596s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/interface -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/interface
+[0.601s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_ros_driver2
+[1.043s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ek/robospace/src/camera'
+[1.044s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.044s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.059s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/livox_sdk2': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/Livox-SDK2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_sdk2
+[1.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/livox_sdk2' returned '0': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/Livox-SDK2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_sdk2
+[1.679s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/livox_sdk2': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_sdk2 -- -j20 -l20
+[1.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/src/camera': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/ek/robospace/build/camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera build --build-base /home/ek/robospace/build/camera/build install --record /home/ek/robospace/build/camera/install.log --single-version-externally-managed install_data
+[3.423s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/src/camera' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/ek/robospace/build/camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera build --build-base /home/ek/robospace/build/camera/build install --record /home/ek/robospace/build/camera/install.log --single-version-externally-managed install_data
+[3.434s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera' for CMake module files
+[3.436s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera' for CMake config files
+[3.438s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera/lib'
+[3.439s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera/bin'
+[3.440s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera/lib/pkgconfig/camera.pc'
+[3.441s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera/lib/python3.10/site-packages'
+[3.441s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera', 'pythonpath')
+[3.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/camera/share/camera/hook/pythonpath.ps1'
+[3.444s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/camera/share/camera/hook/pythonpath.dsv'
+[3.446s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/camera/share/camera/hook/pythonpath.sh'
+[3.449s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/camera/bin'
+[3.449s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(camera)
+[3.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/camera/share/camera/package.ps1'
+[3.455s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/camera/share/camera/package.dsv'
+[3.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/camera/share/camera/package.sh'
+[3.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/camera/share/camera/package.bash'
+[3.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/camera/share/camera/package.zsh'
+[3.490s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/camera/share/colcon-core/packages/camera)
+[8.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/interface -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/interface
+[8.548s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/interface -- -j20 -l20
+[27.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_ros_driver2
+[27.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_ros_driver2 -- -j20 -l20
+[31.720s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/interface -- -j20 -l20
+[31.751s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/interface
+[32.246s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interface)
+[32.247s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface' for CMake module files
+[32.254s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/interface
+[32.255s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface' for CMake config files
+[32.256s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'cmake_prefix_path')
+[32.261s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/cmake_prefix_path.ps1'
+[32.262s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/interface/share/interface/hook/cmake_prefix_path.dsv'
+[32.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/cmake_prefix_path.sh'
+[32.271s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/lib'
+[32.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'ld_library_path_lib')
+[32.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/ld_library_path_lib.ps1'
+[32.277s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/interface/share/interface/hook/ld_library_path_lib.dsv'
+[32.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/ld_library_path_lib.sh'
+[32.284s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/bin'
+[32.285s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/lib/pkgconfig/interface.pc'
+[32.286s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/lib/python3.10/site-packages'
+[32.287s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/bin'
+[32.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.ps1'
+[32.300s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/interface/share/interface/package.dsv'
+[32.302s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.sh'
+[32.309s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.bash'
+[32.312s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.zsh'
+[32.314s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/interface/share/colcon-core/packages/interface)
+[32.322s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interface)
+[32.323s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface' for CMake module files
+[32.328s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface' for CMake config files
+[32.333s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'cmake_prefix_path')
+[32.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/cmake_prefix_path.ps1'
+[32.339s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/interface/share/interface/hook/cmake_prefix_path.dsv'
+[32.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/cmake_prefix_path.sh'
+[32.346s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/lib'
+[32.346s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'ld_library_path_lib')
+[32.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/ld_library_path_lib.ps1'
+[32.356s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/interface/share/interface/hook/ld_library_path_lib.dsv'
+[32.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/interface/share/interface/hook/ld_library_path_lib.sh'
+[32.363s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/bin'
+[32.364s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/lib/pkgconfig/interface.pc'
+[32.365s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/lib/python3.10/site-packages'
+[32.370s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/interface/bin'
+[32.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.ps1'
+[32.381s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/interface/share/interface/package.dsv'
+[32.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.sh'
+[32.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.bash'
+[32.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/interface/share/interface/package.zsh'
+[32.400s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/interface/share/colcon-core/packages/interface)
+[32.408s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ek/robospace/src/FASTLIO2_ROS2/hba' with build type 'ament_cmake'
+[32.409s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/FASTLIO2_ROS2/hba'
+[32.410s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.410s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[32.445s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ek/robospace/src/FASTLIO2_ROS2/localizer' with build type 'ament_cmake'
+[32.446s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/FASTLIO2_ROS2/localizer'
+[32.447s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.448s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[32.482s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ek/robospace/src/FASTLIO2_ROS2/pgo' with build type 'ament_cmake'
+[32.483s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/FASTLIO2_ROS2/pgo'
+[32.484s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.485s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[32.540s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/hba': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/hba -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/hba
+[32.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/localizer': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/localizer -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/localizer
+[32.587s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/pgo': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/pgo -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/pgo
+[43.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/livox_sdk2' returned '0': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_sdk2 -- -j20 -l20
+[43.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/livox_sdk2': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_sdk2
+[43.813s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_sdk2)
+[43.815s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2' for CMake module files
+[43.817s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/livox_sdk2' returned '0': CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_sdk2
+[43.818s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2' for CMake config files
+[43.819s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2/lib'
+[43.819s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_sdk2', 'ld_library_path_lib')
+[43.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/hook/ld_library_path_lib.ps1'
+[43.821s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/hook/ld_library_path_lib.dsv'
+[43.822s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/hook/ld_library_path_lib.sh'
+[43.822s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2/bin'
+[43.823s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2/lib/pkgconfig/livox_sdk2.pc'
+[43.823s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2/lib/python3.10/site-packages'
+[43.824s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_sdk2/bin'
+[43.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/package.ps1'
+[43.826s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/package.dsv'
+[43.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/package.sh'
+[43.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/package.bash'
+[43.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_sdk2/share/livox_sdk2/package.zsh'
+[43.829s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/livox_sdk2/share/colcon-core/packages/livox_sdk2)
+[47.107s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/localizer' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/localizer -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/localizer
+[47.113s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/localizer': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/localizer -- -j20 -l20
+[47.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/pgo' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/pgo -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/pgo
+[47.574s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/pgo': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/pgo -- -j20 -l20
+[48.226s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/hba' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/hba -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/hba
+[48.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/hba': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/hba -- -j20 -l20
+[65.574s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_ros_driver2 -- -j20 -l20
+[65.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_ros_driver2
+[65.800s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[65.802s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2' for CMake module files
+[65.805s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_ros_driver2
+[65.807s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2' for CMake config files
+[65.809s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'cmake_prefix_path')
+[65.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.ps1'
+[65.813s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.dsv'
+[65.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.sh'
+[65.817s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/lib'
+[65.818s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'ld_library_path_lib')
+[65.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.ps1'
+[65.822s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.dsv'
+[65.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.sh'
+[65.825s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/bin'
+[65.826s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[65.827s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/lib/python3.10/site-packages'
+[65.828s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/bin'
+[65.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[65.833s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[65.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[65.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[65.839s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[65.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[65.846s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[65.847s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2' for CMake module files
+[65.850s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2' for CMake config files
+[65.851s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'cmake_prefix_path')
+[65.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.ps1'
+[65.856s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.dsv'
+[65.858s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.sh'
+[65.861s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/lib'
+[65.861s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'ld_library_path_lib')
+[65.862s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.ps1'
+[65.864s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.dsv'
+[65.867s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.sh'
+[65.869s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/bin'
+[65.870s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[65.871s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/lib/python3.10/site-packages'
+[65.872s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/livox_ros_driver2/bin'
+[65.874s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[65.877s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[65.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[65.883s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[65.885s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[65.887s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[65.889s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ek/robospace/src/FASTLIO2_ROS2/fastlio2' with build type 'ament_cmake'
+[65.890s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ek/robospace/src/FASTLIO2_ROS2/fastlio2'
+[65.893s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[65.893s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[65.947s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/fastlio2': CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/hba:/home/ek/robospace/install/interface:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/fastlio2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/fastlio2
+[79.259s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/fastlio2' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/hba:/home/ek/robospace/install/interface:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/fastlio2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/fastlio2
+[79.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/fastlio2': CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/hba:/home/ek/robospace/install/interface:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/fastlio2 -- -j20 -l20
+[196.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/hba' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/hba -- -j20 -l20
+[196.982s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/hba': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/hba
+[197.021s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hba)
+[197.022s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba' for CMake module files
+[197.024s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/hba' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/hba
+[197.024s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba' for CMake config files
+[197.025s] Level 1:colcon.colcon_core.shell:create_environment_hook('hba', 'cmake_prefix_path')
+[197.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/hba/share/hba/hook/cmake_prefix_path.ps1'
+[197.029s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/hba/share/hba/hook/cmake_prefix_path.dsv'
+[197.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/hba/share/hba/hook/cmake_prefix_path.sh'
+[197.032s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/lib'
+[197.032s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/bin'
+[197.033s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/lib/pkgconfig/hba.pc'
+[197.033s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/lib/python3.10/site-packages'
+[197.034s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/bin'
+[197.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.ps1'
+[197.036s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/hba/share/hba/package.dsv'
+[197.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.sh'
+[197.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.bash'
+[197.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.zsh'
+[197.043s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/hba/share/colcon-core/packages/hba)
+[197.045s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hba)
+[197.045s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba' for CMake module files
+[197.046s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba' for CMake config files
+[197.047s] Level 1:colcon.colcon_core.shell:create_environment_hook('hba', 'cmake_prefix_path')
+[197.047s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/hba/share/hba/hook/cmake_prefix_path.ps1'
+[197.048s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/hba/share/hba/hook/cmake_prefix_path.dsv'
+[197.049s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/hba/share/hba/hook/cmake_prefix_path.sh'
+[197.051s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/lib'
+[197.051s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/bin'
+[197.051s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/lib/pkgconfig/hba.pc'
+[197.051s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/lib/python3.10/site-packages'
+[197.052s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/hba/bin'
+[197.053s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.ps1'
+[197.054s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/hba/share/hba/package.dsv'
+[197.056s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.sh'
+[197.057s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.bash'
+[197.059s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/hba/share/hba/package.zsh'
+[197.060s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/hba/share/colcon-core/packages/hba)
+[216.875s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/localizer' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/localizer -- -j20 -l20
+[216.878s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/localizer': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/localizer
+[216.901s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(localizer)
+[216.902s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer' for CMake module files
+[216.903s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/localizer' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/localizer
+[216.903s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer' for CMake config files
+[216.903s] Level 1:colcon.colcon_core.shell:create_environment_hook('localizer', 'cmake_prefix_path')
+[216.904s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/localizer/share/localizer/hook/cmake_prefix_path.ps1'
+[216.904s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/localizer/share/localizer/hook/cmake_prefix_path.dsv'
+[216.905s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/localizer/share/localizer/hook/cmake_prefix_path.sh'
+[216.906s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/lib'
+[216.906s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/bin'
+[216.906s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/lib/pkgconfig/localizer.pc'
+[216.906s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/lib/python3.10/site-packages'
+[216.907s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/bin'
+[216.907s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.ps1'
+[216.908s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/localizer/share/localizer/package.dsv'
+[216.908s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.sh'
+[216.909s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.bash'
+[216.909s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.zsh'
+[216.909s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/localizer/share/colcon-core/packages/localizer)
+[216.910s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(localizer)
+[216.910s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer' for CMake module files
+[216.911s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer' for CMake config files
+[216.911s] Level 1:colcon.colcon_core.shell:create_environment_hook('localizer', 'cmake_prefix_path')
+[216.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/localizer/share/localizer/hook/cmake_prefix_path.ps1'
+[216.912s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/localizer/share/localizer/hook/cmake_prefix_path.dsv'
+[216.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/localizer/share/localizer/hook/cmake_prefix_path.sh'
+[216.913s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/lib'
+[216.914s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/bin'
+[216.914s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/lib/pkgconfig/localizer.pc'
+[216.914s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/lib/python3.10/site-packages'
+[216.914s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/localizer/bin'
+[216.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.ps1'
+[216.916s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/localizer/share/localizer/package.dsv'
+[216.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.sh'
+[216.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.bash'
+[216.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/localizer/share/localizer/package.zsh'
+[216.918s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/localizer/share/colcon-core/packages/localizer)
+[221.139s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/pgo' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/pgo -- -j20 -l20
+[221.143s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/pgo': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/pgo
+[221.168s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pgo)
+[221.169s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo' for CMake module files
+[221.170s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/pgo' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/pgo
+[221.171s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo' for CMake config files
+[221.171s] Level 1:colcon.colcon_core.shell:create_environment_hook('pgo', 'cmake_prefix_path')
+[221.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/pgo/share/pgo/hook/cmake_prefix_path.ps1'
+[221.173s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/pgo/share/pgo/hook/cmake_prefix_path.dsv'
+[221.174s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/pgo/share/pgo/hook/cmake_prefix_path.sh'
+[221.175s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/lib'
+[221.175s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/bin'
+[221.175s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/lib/pkgconfig/pgo.pc'
+[221.176s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/lib/python3.10/site-packages'
+[221.176s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/bin'
+[221.177s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.ps1'
+[221.177s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/pgo/share/pgo/package.dsv'
+[221.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.sh'
+[221.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.bash'
+[221.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.zsh'
+[221.180s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/pgo/share/colcon-core/packages/pgo)
+[221.181s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pgo)
+[221.181s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo' for CMake module files
+[221.182s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo' for CMake config files
+[221.182s] Level 1:colcon.colcon_core.shell:create_environment_hook('pgo', 'cmake_prefix_path')
+[221.182s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/pgo/share/pgo/hook/cmake_prefix_path.ps1'
+[221.183s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/pgo/share/pgo/hook/cmake_prefix_path.dsv'
+[221.183s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/pgo/share/pgo/hook/cmake_prefix_path.sh'
+[221.184s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/lib'
+[221.184s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/bin'
+[221.184s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/lib/pkgconfig/pgo.pc'
+[221.185s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/lib/python3.10/site-packages'
+[221.185s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/pgo/bin'
+[221.186s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.ps1'
+[221.186s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/pgo/share/pgo/package.dsv'
+[221.187s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.sh'
+[221.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.bash'
+[221.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/pgo/share/pgo/package.zsh'
+[221.189s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/pgo/share/colcon-core/packages/pgo)
+[223.218s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/fastlio2' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/hba:/home/ek/robospace/install/interface:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/fastlio2 -- -j20 -l20
+[223.222s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ek/robospace/build/fastlio2': CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/hba:/home/ek/robospace/install/interface:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/fastlio2
+[223.252s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fastlio2)
+[223.253s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2' for CMake module files
+[223.255s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ek/robospace/build/fastlio2' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/hba:/home/ek/robospace/install/interface:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/fastlio2
+[223.256s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2' for CMake config files
+[223.257s] Level 1:colcon.colcon_core.shell:create_environment_hook('fastlio2', 'cmake_prefix_path')
+[223.257s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.ps1'
+[223.259s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.dsv'
+[223.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.sh'
+[223.261s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/lib'
+[223.262s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/bin'
+[223.262s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/lib/pkgconfig/fastlio2.pc'
+[223.262s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/lib/python3.10/site-packages'
+[223.264s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/bin'
+[223.264s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.ps1'
+[223.266s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/fastlio2/share/fastlio2/package.dsv'
+[223.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.sh'
+[223.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.bash'
+[223.270s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.zsh'
+[223.270s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/fastlio2/share/colcon-core/packages/fastlio2)
+[223.271s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fastlio2)
+[223.272s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2' for CMake module files
+[223.273s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2' for CMake config files
+[223.273s] Level 1:colcon.colcon_core.shell:create_environment_hook('fastlio2', 'cmake_prefix_path')
+[223.274s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.ps1'
+[223.274s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.dsv'
+[223.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.sh'
+[223.276s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/lib'
+[223.276s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/bin'
+[223.276s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/lib/pkgconfig/fastlio2.pc'
+[223.277s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/lib/python3.10/site-packages'
+[223.277s] Level 1:colcon.colcon_core.environment:checking '/home/ek/robospace/install/fastlio2/bin'
+[223.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.ps1'
+[223.279s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ek/robospace/install/fastlio2/share/fastlio2/package.dsv'
+[223.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.sh'
+[223.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.bash'
+[223.281s] INFO:colcon.colcon_core.shell:Creating package script '/home/ek/robospace/install/fastlio2/share/fastlio2/package.zsh'
+[223.281s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ek/robospace/install/fastlio2/share/colcon-core/packages/fastlio2)
+[223.282s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ek/robospace/src/mid360' with build type 'ament_python'
+[223.282s] Level 1:colcon.colcon_core.shell:create_environment_hook('mid360', 'ament_prefix_path')
+[223.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/mid360/share/mid360/hook/ament_prefix_path.ps1'
+[223.286s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ek/robospace/install/mid360/share/mid360/hook/ament_prefix_path.dsv'
+[223.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ek/robospace/install/mid360/share/mid360/hook/ament_prefix_path.sh'
+[223.290s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[223.291s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[224.078s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ek/robospace/src/mid360'
+[224.078s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[224.079s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment

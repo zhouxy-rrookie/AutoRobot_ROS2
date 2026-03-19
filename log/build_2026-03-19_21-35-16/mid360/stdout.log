@@ -1,0 +1,50 @@
+running egg_info
+creating ../../build/mid360/mid360.egg-info
+writing ../../build/mid360/mid360.egg-info/PKG-INFO
+writing dependency_links to ../../build/mid360/mid360.egg-info/dependency_links.txt
+writing entry points to ../../build/mid360/mid360.egg-info/entry_points.txt
+writing requirements to ../../build/mid360/mid360.egg-info/requires.txt
+writing top-level names to ../../build/mid360/mid360.egg-info/top_level.txt
+writing manifest file '../../build/mid360/mid360.egg-info/SOURCES.txt'
+reading manifest file '../../build/mid360/mid360.egg-info/SOURCES.txt'
+writing manifest file '../../build/mid360/mid360.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ek/robospace/build/mid360/build
+creating /home/ek/robospace/build/mid360/build/lib
+creating /home/ek/robospace/build/mid360/build/lib/mid360
+copying mid360/relocalization_node.py -> /home/ek/robospace/build/mid360/build/lib/mid360
+copying mid360/global_pose_cli.py -> /home/ek/robospace/build/mid360/build/lib/mid360
+copying mid360/__init__.py -> /home/ek/robospace/build/mid360/build/lib/mid360
+running install
+running install_lib
+creating /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+copying /home/ek/robospace/build/mid360/build/lib/mid360/relocalization_node.py -> /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+copying /home/ek/robospace/build/mid360/build/lib/mid360/global_pose_cli.py -> /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+copying /home/ek/robospace/build/mid360/build/lib/mid360/__init__.py -> /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+byte-compiling /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360/relocalization_node.py to relocalization_node.cpython-310.pyc
+byte-compiling /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360/global_pose_cli.py to global_pose_cli.cpython-310.pyc
+byte-compiling /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/ek/robospace/install/mid360/share/ament_index
+creating /home/ek/robospace/install/mid360/share/ament_index/resource_index
+creating /home/ek/robospace/install/mid360/share/ament_index/resource_index/packages
+copying resource/mid360 -> /home/ek/robospace/install/mid360/share/ament_index/resource_index/packages
+copying package.xml -> /home/ek/robospace/install/mid360/share/mid360
+creating /home/ek/robospace/install/mid360/share/mid360/launch
+copying launch/mid360.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+copying launch/mid360_with_rviz.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+copying launch/d435i_mid360.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+copying launch/relocalization.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+copying launch/mid360_fastlio.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+copying launch/mid360_global_localization.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+creating /home/ek/robospace/install/mid360/share/mid360/config
+copying config/mid360.json -> /home/ek/robospace/install/mid360/share/mid360/config
+copying config/fastlio_mid360.yaml -> /home/ek/robospace/install/mid360/share/mid360/config
+copying README.md -> /home/ek/robospace/install/mid360/share/mid360
+running install_egg_info
+Copying ../../build/mid360/mid360.egg-info to /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360-0.0.1-py3.10.egg-info
+running install_scripts
+Installing mid360_global_pose_cli script to /home/ek/robospace/install/mid360/lib/mid360
+Installing mid360_relocalization script to /home/ek/robospace/install/mid360/lib/mid360
+writing list of installed files to '/home/ek/robospace/build/mid360/install.log'

@@ -1,0 +1,9 @@
+[33mCMake Warning:
+  Manually-specified variables were not used by the project:
+
+    HUMBLE_ROS
+    PYTHON_EXECUTABLE
+    Python3_EXECUTABLE
+    ROS_EDITION
+
+[0m

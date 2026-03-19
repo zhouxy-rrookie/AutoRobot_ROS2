@@ -1,0 +1,10 @@
+{
+  "package_name": "interface",
+  "non_idl_tuples": [
+    "/home/ek/robospace/src/FASTLIO2_ROS2/interface:srv/SaveMaps.srv",
+    "/home/ek/robospace/src/FASTLIO2_ROS2/interface:srv/Relocalize.srv",
+    "/home/ek/robospace/src/FASTLIO2_ROS2/interface:srv/IsValid.srv",
+    "/home/ek/robospace/src/FASTLIO2_ROS2/interface:srv/RefineMap.srv",
+    "/home/ek/robospace/src/FASTLIO2_ROS2/interface:srv/SavePoses.srv"
+  ]
+}

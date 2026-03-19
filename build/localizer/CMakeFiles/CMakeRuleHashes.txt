@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+db18ca38990b169cc6b2fe3391465f59 CMakeFiles/localizer_uninstall

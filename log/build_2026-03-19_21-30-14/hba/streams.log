@@ -1,0 +1,147 @@
+[0.125s] Invoking command in '/home/ek/robospace/build/hba': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/hba -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/hba
+[0.472s] -- The C compiler identification is GNU 11.4.0
+[0.988s] -- The CXX compiler identification is GNU 11.4.0
+[1.051s] -- Detecting C compiler ABI info
+[1.550s] -- Detecting C compiler ABI info - done
+[1.615s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.616s] -- Detecting C compile features
+[1.619s] -- Detecting C compile features - done
+[1.636s] -- Detecting CXX compiler ABI info
+[2.143s] -- Detecting CXX compiler ABI info - done
+[2.206s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.207s] -- Detecting CXX compile features
+[2.208s] -- Detecting CXX compile features - done
+[2.220s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.236s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.937s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[4.177s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.205s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.244s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.308s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.384s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.590s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.603s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.181s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.392s] -- Found FastRTPS: /opt/ros/humble/include  
+[5.666s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.702s] -- Looking for pthread.h
+[6.021s] -- Looking for pthread.h - found
+[6.023s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.350s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.355s] -- Found Threads: TRUE  
+[6.630s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[6.770s] -- Found interface: 0.0.0 (/home/ek/robospace/install/interface/share/interface/cmake)
+[6.834s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[7.004s] -- Checking for module 'eigen3'
+[7.057s] --   Found eigen3, version 3.4.0
+[7.190s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[7.191s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[7.381s] -- Checking for module 'flann'
+[7.442s] --   Found flann, version 1.9.1
+[7.621s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[7.627s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[11.669s] -- Checking for module 'libusb-1.0'
+[11.708s] --   Found libusb-1.0, version 1.0.25
+[11.824s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[11.829s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[12.021s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[12.550s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[12.574s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[12.596s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[13.084s] -- Found Qhull version 8.0.2
+[13.565s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[14.047s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[14.050s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[14.052s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[14.055s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[14.057s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[14.060s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[14.061s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[14.062s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[14.064s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[14.067s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[14.070s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[14.072s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[14.075s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[14.079s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[14.080s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[14.083s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[14.086s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[14.089s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[14.091s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[14.094s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[14.096s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[14.097s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[14.098s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[14.100s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[14.103s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[14.180s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.70") found components: graph serialization program_options random timer chrono 
+[14.201s] -- GTSAM include directory:  /usr/local/lib/cmake/GTSAM/../../../include
+[14.203s] [33mCMake Warning (dev) at CMakeLists.txt:30 (find_package):
+[14.204s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[14.204s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[14.204s]   command to set the policy and suppress this warning.
+[14.204s] 
+[14.204s]   CMake variable PCL_ROOT is set to:
+[14.204s] 
+[14.205s]     /usr
+[14.205s] 
+[14.205s]   For compatibility, CMake is ignoring the variable.
+[14.205s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[14.205s] [0m
+[15.255s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[15.563s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[15.565s] -- Configured cppcheck include dirs: 
+[15.565s] -- Configured cppcheck exclude dirs and/or files: 
+[15.567s] -- Added test 'flake8' to check Python code syntax and style conventions
+[15.570s] -- Added test 'lint_cmake' to check CMake code style
+[15.572s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[15.577s] -- Added test 'uncrustify' to check C / C++ code style
+[15.578s] -- Configured uncrustify additional arguments: 
+[15.579s] -- Added test 'xmllint' to check XML markup files
+[15.585s] -- Configuring done
+[15.719s] -- Generating done
+[15.726s] [33mCMake Warning:
+[15.727s]   Manually-specified variables were not used by the project:
+[15.727s] 
+[15.727s]     HUMBLE_ROS
+[15.727s]     PYTHON_EXECUTABLE
+[15.727s]     ROS_EDITION
+[15.728s] 
+[15.728s] [0m
+[15.753s] -- Build files have been written to: /home/ek/robospace/build/hba
+[15.811s] Invoked command in '/home/ek/robospace/build/hba' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/hba -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/hba
+[15.817s] Invoking command in '/home/ek/robospace/build/hba': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/hba -- -j20 -l20
+[15.962s] [ 20%] [32mBuilding CXX object CMakeFiles/hba_node.dir/src/hba_node.cpp.o[0m
+[15.969s] [ 40%] [32mBuilding CXX object CMakeFiles/hba_node.dir/src/hba/commons.cpp.o[0m
+[15.971s] [ 60%] [32mBuilding CXX object CMakeFiles/hba_node.dir/src/hba/hba.cpp.o[0m
+[15.975s] [ 80%] [32mBuilding CXX object CMakeFiles/hba_node.dir/src/hba/blam.cpp.o[0m
+[161.770s] [100%] [32m[1mLinking CXX executable hba_node[0m
+[164.526s] [100%] Built target hba_node
+[164.561s] Invoked command in '/home/ek/robospace/build/hba' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/hba -- -j20 -l20
+[164.567s] Invoking command in '/home/ek/robospace/build/hba': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/hba
+[164.589s] -- Install configuration: "Release"
+[164.590s] -- Installing: /home/ek/robospace/install/hba/lib/hba/hba_node
+[164.593s] -- Set runtime path of "/home/ek/robospace/install/hba/lib/hba/hba_node" to ""
+[164.593s] -- Installing: /home/ek/robospace/install/hba/share/hba/launch
+[164.594s] -- Installing: /home/ek/robospace/install/hba/share/hba/launch/hba_launch.py
+[164.594s] -- Installing: /home/ek/robospace/install/hba/share/hba/config
+[164.594s] -- Installing: /home/ek/robospace/install/hba/share/hba/config/hba.yaml
+[164.595s] -- Installing: /home/ek/robospace/install/hba/share/hba/rviz
+[164.595s] -- Installing: /home/ek/robospace/install/hba/share/hba/rviz/hba.rviz
+[164.595s] -- Installing: /home/ek/robospace/install/hba/share/ament_index/resource_index/package_run_dependencies/hba
+[164.596s] -- Installing: /home/ek/robospace/install/hba/share/ament_index/resource_index/parent_prefix_path/hba
+[164.598s] -- Installing: /home/ek/robospace/install/hba/share/hba/environment/ament_prefix_path.sh
+[164.599s] -- Installing: /home/ek/robospace/install/hba/share/hba/environment/ament_prefix_path.dsv
+[164.599s] -- Installing: /home/ek/robospace/install/hba/share/hba/environment/path.sh
+[164.599s] -- Installing: /home/ek/robospace/install/hba/share/hba/environment/path.dsv
+[164.600s] -- Installing: /home/ek/robospace/install/hba/share/hba/local_setup.bash
+[164.600s] -- Installing: /home/ek/robospace/install/hba/share/hba/local_setup.sh
+[164.600s] -- Installing: /home/ek/robospace/install/hba/share/hba/local_setup.zsh
+[164.601s] -- Installing: /home/ek/robospace/install/hba/share/hba/local_setup.dsv
+[164.601s] -- Installing: /home/ek/robospace/install/hba/share/hba/package.dsv
+[164.602s] -- Installing: /home/ek/robospace/install/hba/share/ament_index/resource_index/packages/hba
+[164.602s] -- Installing: /home/ek/robospace/install/hba/share/hba/cmake/hbaConfig.cmake
+[164.602s] -- Installing: /home/ek/robospace/install/hba/share/hba/cmake/hbaConfig-version.cmake
+[164.603s] -- Installing: /home/ek/robospace/install/hba/share/hba/package.xml
+[164.609s] Invoked command in '/home/ek/robospace/build/hba' returned '0': CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/home/ek/robospace/install/pgo:/home/ek/robospace/install/localizer:/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/hba:/home/ek/robospace/install/mid360:/home/ek/robospace/install/camera:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/home/ek/robospace/install/livox_sdk2/lib:/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/hba

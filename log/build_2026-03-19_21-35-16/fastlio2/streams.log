@@ -1,0 +1,143 @@
+[0.019s] Invoking command in '/home/ek/robospace/build/fastlio2': AMENT_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/fastlio2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/fastlio2
+[0.112s] -- The C compiler identification is GNU 11.4.0
+[0.199s] -- The CXX compiler identification is GNU 11.4.0
+[0.211s] -- Detecting C compiler ABI info
+[0.318s] -- Detecting C compiler ABI info - done
+[0.335s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.336s] -- Detecting C compile features
+[0.337s] -- Detecting C compile features - done
+[0.343s] -- Detecting CXX compiler ABI info
+[0.470s] -- Detecting CXX compiler ABI info - done
+[0.485s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.485s] -- Detecting CXX compile features
+[0.486s] -- Detecting CXX compile features - done
+[0.489s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.731s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.870s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.937s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.944s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.957s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.975s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.000s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.068s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.072s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.206s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.250s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.321s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.333s] -- Looking for pthread.h
+[1.438s] -- Looking for pthread.h - found
+[1.438s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.545s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.547s] -- Found Threads: TRUE  
+[1.614s] -- Found tf2: 0.25.17 (/opt/ros/humble/share/tf2/cmake)
+[1.642s] -- Found tf2_ros: 0.25.17 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.774s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.775s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.790s] -- Found livox_ros_driver2: 1.0.0 (/home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[1.844s] -- Checking for module 'eigen3'
+[1.861s] --   Found eigen3, version 3.4.0
+[1.907s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.907s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.954s] -- Checking for module 'flann'
+[1.971s] --   Found flann, version 1.9.1
+[2.026s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[2.027s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[3.245s] -- Checking for module 'libusb-1.0'
+[3.263s] --   Found libusb-1.0, version 1.0.25
+[3.312s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[3.313s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.391s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.580s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[3.588s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.595s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.777s] -- Found Qhull version 8.0.2
+[3.965s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.139s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[4.140s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[4.141s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[4.142s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[4.143s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[4.144s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[4.145s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[4.145s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[4.146s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[4.148s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[4.149s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[4.150s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[4.152s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[4.153s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[4.154s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[4.156s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[4.157s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[4.158s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[4.160s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[4.161s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[4.162s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[4.163s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[4.163s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[4.164s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[4.166s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[4.225s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[4.706s] [33mCMake Warning (dev) at CMakeLists.txt:36 (find_package):
+[4.707s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[4.707s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[4.707s]   command to set the policy and suppress this warning.
+[4.707s] 
+[4.707s]   CMake variable PCL_ROOT is set to:
+[4.707s] 
+[4.707s]     /usr
+[4.707s] 
+[4.707s]   For compatibility, CMake is ignoring the variable.
+[4.708s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.708s] [0m
+[4.757s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.895s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.895s] -- Configured cppcheck include dirs: 
+[4.895s] -- Configured cppcheck exclude dirs and/or files: 
+[4.896s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.897s] -- Added test 'lint_cmake' to check CMake code style
+[4.897s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.899s] -- Added test 'uncrustify' to check C / C++ code style
+[4.899s] -- Configured uncrustify additional arguments: 
+[4.899s] -- Added test 'xmllint' to check XML markup files
+[4.901s] -- Configuring done
+[4.943s] -- Generating done
+[4.945s] [33mCMake Warning:
+[4.945s]   Manually-specified variables were not used by the project:
+[4.945s] 
+[4.945s]     HUMBLE_ROS
+[4.946s]     PYTHON_EXECUTABLE
+[4.946s]     ROS_EDITION
+[4.946s] 
+[4.946s] [0m
+[4.955s] -- Build files have been written to: /home/ek/robospace/build/fastlio2
+[4.977s] Invoked command in '/home/ek/robospace/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/fastlio2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/fastlio2
+[4.978s] Invoking command in '/home/ek/robospace/build/fastlio2': AMENT_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/fastlio2 -- -j20 -l20
+[5.048s] [35m[1mConsolidate compiler generated dependencies of target lio_node[0m
+[5.105s] [100%] Built target lio_node
+[5.119s] Invoked command in '/home/ek/robospace/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/fastlio2 -- -j20 -l20
+[5.122s] Invoking command in '/home/ek/robospace/build/fastlio2': AMENT_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/fastlio2
+[5.132s] -- Install configuration: "Release"
+[5.133s] -- Up-to-date: /home/ek/robospace/install/fastlio2/lib/fastlio2/lio_node
+[5.133s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/launch
+[5.133s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/launch/lio_launch.py
+[5.133s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/rviz
+[5.133s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/rviz/fastlio2.rviz
+[5.133s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/config
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/config/lio.yaml
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/ament_index/resource_index/package_run_dependencies/fastlio2
+[5.134s] -- Installing: /home/ek/robospace/install/fastlio2/share/ament_index/resource_index/parent_prefix_path/fastlio2
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/environment/ament_prefix_path.sh
+[5.134s] -- Installing: /home/ek/robospace/install/fastlio2/share/fastlio2/environment/ament_prefix_path.dsv
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/environment/path.sh
+[5.134s] -- Installing: /home/ek/robospace/install/fastlio2/share/fastlio2/environment/path.dsv
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/local_setup.bash
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/local_setup.sh
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/local_setup.zsh
+[5.134s] -- Installing: /home/ek/robospace/install/fastlio2/share/fastlio2/local_setup.dsv
+[5.134s] -- Installing: /home/ek/robospace/install/fastlio2/share/fastlio2/package.dsv
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/ament_index/resource_index/packages/fastlio2
+[5.134s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/cmake/fastlio2Config.cmake
+[5.135s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/cmake/fastlio2Config-version.cmake
+[5.135s] -- Up-to-date: /home/ek/robospace/install/fastlio2/share/fastlio2/package.xml
+[5.137s] Invoked command in '/home/ek/robospace/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/livox_ros_driver2:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/fastlio2

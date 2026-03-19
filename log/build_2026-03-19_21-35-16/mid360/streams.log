@@ -1,0 +1,52 @@
+[0.902s] Invoking command in '/home/ek/robospace/src/mid360': AMENT_PREFIX_PATH=/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2 CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/build/mid360/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/mid360/lib/python3.10/site-packages:/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mid360 build --build-base /home/ek/robospace/build/mid360/build install --record /home/ek/robospace/build/mid360/install.log --single-version-externally-managed install_data
+[1.189s] running egg_info
+[1.190s] creating ../../build/mid360/mid360.egg-info
+[1.190s] writing ../../build/mid360/mid360.egg-info/PKG-INFO
+[1.190s] writing dependency_links to ../../build/mid360/mid360.egg-info/dependency_links.txt
+[1.191s] writing entry points to ../../build/mid360/mid360.egg-info/entry_points.txt
+[1.191s] writing requirements to ../../build/mid360/mid360.egg-info/requires.txt
+[1.191s] writing top-level names to ../../build/mid360/mid360.egg-info/top_level.txt
+[1.191s] writing manifest file '../../build/mid360/mid360.egg-info/SOURCES.txt'
+[1.193s] reading manifest file '../../build/mid360/mid360.egg-info/SOURCES.txt'
+[1.194s] writing manifest file '../../build/mid360/mid360.egg-info/SOURCES.txt'
+[1.194s] running build
+[1.194s] running build_py
+[1.194s] creating /home/ek/robospace/build/mid360/build
+[1.194s] creating /home/ek/robospace/build/mid360/build/lib
+[1.194s] creating /home/ek/robospace/build/mid360/build/lib/mid360
+[1.194s] copying mid360/relocalization_node.py -> /home/ek/robospace/build/mid360/build/lib/mid360
+[1.230s] copying mid360/global_pose_cli.py -> /home/ek/robospace/build/mid360/build/lib/mid360
+[1.231s] copying mid360/__init__.py -> /home/ek/robospace/build/mid360/build/lib/mid360
+[1.231s] running install
+[1.231s] running install_lib
+[1.233s] creating /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+[1.233s] copying /home/ek/robospace/build/mid360/build/lib/mid360/relocalization_node.py -> /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+[1.233s] copying /home/ek/robospace/build/mid360/build/lib/mid360/global_pose_cli.py -> /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+[1.233s] copying /home/ek/robospace/build/mid360/build/lib/mid360/__init__.py -> /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360
+[1.234s] byte-compiling /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360/relocalization_node.py to relocalization_node.cpython-310.pyc
+[1.242s] byte-compiling /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360/global_pose_cli.py to global_pose_cli.cpython-310.pyc
+[1.242s] byte-compiling /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360/__init__.py to __init__.cpython-310.pyc
+[1.243s] running install_data
+[1.243s] creating /home/ek/robospace/install/mid360/share/ament_index
+[1.243s] creating /home/ek/robospace/install/mid360/share/ament_index/resource_index
+[1.243s] creating /home/ek/robospace/install/mid360/share/ament_index/resource_index/packages
+[1.243s] copying resource/mid360 -> /home/ek/robospace/install/mid360/share/ament_index/resource_index/packages
+[1.243s] copying package.xml -> /home/ek/robospace/install/mid360/share/mid360
+[1.244s] creating /home/ek/robospace/install/mid360/share/mid360/launch
+[1.244s] copying launch/mid360.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+[1.244s] copying launch/mid360_with_rviz.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+[1.244s] copying launch/d435i_mid360.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+[1.244s] copying launch/relocalization.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+[1.244s] copying launch/mid360_fastlio.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+[1.244s] copying launch/mid360_global_localization.launch.py -> /home/ek/robospace/install/mid360/share/mid360/launch
+[1.245s] creating /home/ek/robospace/install/mid360/share/mid360/config
+[1.245s] copying config/mid360.json -> /home/ek/robospace/install/mid360/share/mid360/config
+[1.245s] copying config/fastlio_mid360.yaml -> /home/ek/robospace/install/mid360/share/mid360/config
+[1.245s] copying README.md -> /home/ek/robospace/install/mid360/share/mid360
+[1.245s] running install_egg_info
+[1.248s] Copying ../../build/mid360/mid360.egg-info to /home/ek/robospace/install/mid360/lib/python3.10/site-packages/mid360-0.0.1-py3.10.egg-info
+[1.249s] running install_scripts
+[1.282s] Installing mid360_global_pose_cli script to /home/ek/robospace/install/mid360/lib/mid360
+[1.282s] Installing mid360_relocalization script to /home/ek/robospace/install/mid360/lib/mid360
+[1.282s] writing list of installed files to '/home/ek/robospace/build/mid360/install.log'
+[1.320s] Invoked command in '/home/ek/robospace/src/mid360' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2:/home/ek/robospace/install/camera:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/fastlio2:/home/ek/robospace/install/livox_ros_driver2 CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/livox_ros_driver2/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/build/mid360/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/mid360/lib/python3.10/site-packages:/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mid360 build --build-base /home/ek/robospace/build/mid360/build install --record /home/ek/robospace/build/mid360/install.log --single-version-externally-managed install_data

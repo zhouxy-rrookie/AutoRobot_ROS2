@@ -1,0 +1,297 @@
+[0.029s] Invoking command in '/home/ek/robospace/build/interface': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/interface -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/interface
+[0.443s] -- The C compiler identification is GNU 11.4.0
+[0.443s] -- The CXX compiler identification is GNU 11.4.0
+[0.443s] -- Detecting C compiler ABI info
+[0.443s] -- Detecting C compiler ABI info - done
+[0.443s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.443s] -- Detecting C compile features
+[0.443s] -- Detecting C compile features - done
+[0.443s] -- Detecting CXX compiler ABI info
+[0.547s] -- Detecting CXX compiler ABI info - done
+[0.559s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.559s] -- Detecting CXX compile features
+[0.560s] -- Detecting CXX compile features - done
+[0.567s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.824s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.984s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[1.051s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.060s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.077s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.098s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.127s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.178s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.702s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.256s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.477s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.512s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.514s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.556s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.556s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.556s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.556s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.589s] -- Found PythonExtra: .so  
+[2.662s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.695s] -- Added test 'lint_cmake' to check CMake code style
+[2.697s] -- Added test 'xmllint' to check XML markup files
+[2.700s] -- Configuring done
+[2.758s] -- Generating done
+[2.761s] [33mCMake Warning:
+[2.761s]   Manually-specified variables were not used by the project:
+[2.761s] 
+[2.761s]     HUMBLE_ROS
+[2.762s]     ROS_EDITION
+[2.762s] 
+[2.762s] [0m
+[2.775s] -- Build files have been written to: /home/ek/robospace/build/interface
+[2.787s] Invoked command in '/home/ek/robospace/build/interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/interface -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/interface
+[2.788s] Invoking command in '/home/ek/robospace/build/interface': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/interface -- -j20 -l20
+[2.855s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_generator_c[0m
+[2.867s] [  1%] Built target interface__cpp
+[2.878s] [ 12%] Built target interface__rosidl_generator_c
+[2.884s] [ 12%] Built target ament_cmake_python_copy_interface
+[2.889s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_cpp[0m
+[2.890s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_cpp[0m
+[2.891s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_cpp[0m
+[2.897s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_c[0m
+[2.901s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_c[0m
+[2.904s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_c[0m
+[2.922s] [ 25%] Built target interface__rosidl_typesupport_introspection_c
+[2.922s] [ 34%] Built target interface__rosidl_typesupport_cpp
+[2.925s] [ 46%] Built target interface__rosidl_typesupport_introspection_cpp
+[2.926s] [ 57%] Built target interface__rosidl_typesupport_fastrtps_cpp
+[2.928s] [ 68%] Built target interface__rosidl_typesupport_c
+[2.936s] [ 79%] Built target interface__rosidl_typesupport_fastrtps_c
+[2.971s] [ 79%] Built target interface
+[3.007s] [ 80%] Built target interface__py
+[3.028s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_generator_py[0m
+[3.056s] [ 90%] Built target interface__rosidl_generator_py
+[3.073s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_c__pyext[0m
+[3.073s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_c__pyext[0m
+[3.074s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_c__pyext[0m
+[3.094s] [ 93%] Built target interface__rosidl_typesupport_c__pyext
+[3.095s] [ 96%] Built target interface__rosidl_typesupport_introspection_c__pyext
+[3.096s] [100%] Built target interface__rosidl_typesupport_fastrtps_c__pyext
+[3.286s] running egg_info
+[3.287s] writing interface.egg-info/PKG-INFO
+[3.287s] writing dependency_links to interface.egg-info/dependency_links.txt
+[3.287s] writing top-level names to interface.egg-info/top_level.txt
+[3.291s] reading manifest file 'interface.egg-info/SOURCES.txt'
+[3.293s] writing manifest file 'interface.egg-info/SOURCES.txt'
+[3.331s] [100%] Built target ament_cmake_python_build_interface_egg
+[3.349s] Invoked command in '/home/ek/robospace/build/interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/interface -- -j20 -l20
+[3.353s] Invoking command in '/home/ek/robospace/build/interface': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/interface
+[3.364s] -- Install configuration: ""
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/share/ament_index/resource_index/rosidl_interfaces/interface
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/save_maps.h
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/save_poses.h
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/refine_map.h
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__functions.h
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__type_support.h
+[3.365s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__functions.c
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__functions.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__struct.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__functions.c
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__functions.c
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__type_support.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__type_support.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__type_support.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__type_support.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__functions.c
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__struct.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__functions.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__functions.h
+[3.366s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__functions.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__struct.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__struct.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__functions.c
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__struct.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/relocalize.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/is_valid.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg/rosidl_generator_c__visibility_control.h
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/environment/library_path.sh
+[3.367s] -- Installing: /home/ek/robospace/install/interface/share/interface/environment/library_path.dsv
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_generator_c.so
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface
+[3.367s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_fastrtps_c.h
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_fastrtps_c.h
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_fastrtps_c.h
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_fastrtps_c.h
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_fastrtps_c.h
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_typesupport_fastrtps_c.so
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv
+[3.368s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/save_maps.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__type_support.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__traits.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__traits.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__builder.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__struct.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__type_support.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__builder.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__traits.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__struct.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__type_support.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__traits.hpp
+[3.369s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__builder.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__struct.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__builder.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__struct.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__type_support.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__type_support.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__traits.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__builder.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__struct.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/is_valid.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/save_poses.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/relocalize.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/refine_map.hpp
+[3.370s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_fastrtps_cpp.hpp
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/dds_fastrtps
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_fastrtps_cpp.hpp
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_fastrtps_cpp.hpp
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_fastrtps_cpp.hpp
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_typesupport_fastrtps_cpp.so
+[3.371s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__type_support.c
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_introspection_c.h
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_introspection_c.h
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__type_support.c
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_introspection_c.h
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__type_support.c
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__type_support.c
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_introspection_c.h
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_introspection_c.h
+[3.372s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__type_support.c
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_typesupport_introspection_c.so
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_typesupport_c.so
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_introspection_cpp.hpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_introspection_cpp.hpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_introspection_cpp.hpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__type_support.cpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_introspection_cpp.hpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_poses__type_support.cpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/refine_map__type_support.cpp
+[3.373s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/relocalize__type_support.cpp
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_introspection_cpp.hpp
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/include/interface/interface/srv/detail/is_valid__type_support.cpp
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_typesupport_introspection_cpp.so
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_typesupport_cpp.so
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/environment/pythonpath.sh
+[3.374s] -- Installing: /home/ek/robospace/install/interface/share/interface/environment/pythonpath.dsv
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info
+[3.374s] -- Installing: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.374s] -- Installing: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/top_level.txt
+[3.374s] -- Installing: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.374s] -- Installing: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface-0.0.0-py3.10.egg-info/PKG-INFO
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_save_maps_s.c
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_refine_map_s.c
+[3.374s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_relocalize.py
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_save_poses.py
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_is_valid_s.c
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_refine_map.py
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_save_poses_s.c
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_relocalize_s.c
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_save_maps.py
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/__init__.py
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv/_is_valid.py
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/libinterface__rosidl_generator_py.so
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/_interface_s.ep.rosidl_typesupport_introspection_c.c
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/_interface_s.ep.rosidl_typesupport_c.c
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.375s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.375s] -- Installing: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/__init__.py
+[3.443s] Listing '/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface'...
+[3.443s] Compiling '/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/__init__.py'...
+[3.443s] Listing '/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/srv'...
+[3.453s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.454s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.454s] -- Up-to-date: /home/ek/robospace/install/interface/local/lib/python3.10/dist-packages/interface/interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.455s] -- Up-to-date: /home/ek/robospace/install/interface/lib/libinterface__rosidl_generator_py.so
+[3.456s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SaveMaps.idl
+[3.456s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/Relocalize.idl
+[3.456s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/IsValid.idl
+[3.456s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/RefineMap.idl
+[3.457s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SavePoses.idl
+[3.457s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SaveMaps.srv
+[3.457s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SaveMaps_Request.msg
+[3.457s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SaveMaps_Response.msg
+[3.457s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/Relocalize.srv
+[3.458s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/Relocalize_Request.msg
+[3.458s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/Relocalize_Response.msg
+[3.458s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/IsValid.srv
+[3.458s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/IsValid_Request.msg
+[3.458s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/IsValid_Response.msg
+[3.459s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/RefineMap.srv
+[3.459s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/RefineMap_Request.msg
+[3.459s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/RefineMap_Response.msg
+[3.459s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SavePoses.srv
+[3.459s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SavePoses_Request.msg
+[3.459s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/srv/SavePoses_Response.msg
+[3.460s] -- Up-to-date: /home/ek/robospace/install/interface/share/ament_index/resource_index/package_run_dependencies/interface
+[3.460s] -- Installing: /home/ek/robospace/install/interface/share/ament_index/resource_index/parent_prefix_path/interface
+[3.460s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/environment/ament_prefix_path.sh
+[3.460s] -- Installing: /home/ek/robospace/install/interface/share/interface/environment/ament_prefix_path.dsv
+[3.460s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/environment/path.sh
+[3.461s] -- Installing: /home/ek/robospace/install/interface/share/interface/environment/path.dsv
+[3.461s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/local_setup.bash
+[3.461s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/local_setup.sh
+[3.461s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/local_setup.zsh
+[3.461s] -- Installing: /home/ek/robospace/install/interface/share/interface/local_setup.dsv
+[3.461s] -- Installing: /home/ek/robospace/install/interface/share/interface/package.dsv
+[3.462s] -- Up-to-date: /home/ek/robospace/install/interface/share/ament_index/resource_index/packages/interface
+[3.462s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_generator_cExport.cmake
+[3.462s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_generator_cExport-noconfig.cmake
+[3.462s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[3.462s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.462s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_generator_cppExport.cmake
+[3.463s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.463s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.463s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cExport.cmake
+[3.463s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.464s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_cExport.cmake
+[3.464s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_cExport-noconfig.cmake
+[3.465s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cppExport.cmake
+[3.465s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.466s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_cppExport.cmake
+[3.466s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interface__rosidl_typesupport_cppExport-noconfig.cmake
+[3.466s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_generator_pyExport.cmake
+[3.466s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/export_interface__rosidl_generator_pyExport-noconfig.cmake
+[3.466s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/rosidl_cmake-extras.cmake
+[3.467s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.468s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.468s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/ament_cmake_export_libraries-extras.cmake
+[3.468s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/ament_cmake_export_targets-extras.cmake
+[3.469s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.469s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.469s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interfaceConfig.cmake
+[3.470s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/cmake/interfaceConfig-version.cmake
+[3.471s] -- Up-to-date: /home/ek/robospace/install/interface/share/interface/package.xml
+[3.471s] Invoked command in '/home/ek/robospace/build/interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/interface

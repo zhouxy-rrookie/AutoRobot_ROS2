@@ -1,0 +1,5 @@
+/home/ek/robospace/build/interface/rosidl_adapter/interface:srv/SaveMaps.idl
+/home/ek/robospace/build/interface/rosidl_adapter/interface:srv/Relocalize.idl
+/home/ek/robospace/build/interface/rosidl_adapter/interface:srv/IsValid.idl
+/home/ek/robospace/build/interface/rosidl_adapter/interface:srv/RefineMap.idl
+/home/ek/robospace/build/interface/rosidl_adapter/interface:srv/SavePoses.idl

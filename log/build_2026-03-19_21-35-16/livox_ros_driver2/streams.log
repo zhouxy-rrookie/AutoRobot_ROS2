@@ -1,0 +1,299 @@
+[0.023s] Invoking command in '/home/ek/robospace/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_ros_driver2
+[0.435s] -- The C compiler identification is GNU 11.4.0
+[0.435s] -- The CXX compiler identification is GNU 11.4.0
+[0.435s] -- Detecting C compiler ABI info
+[0.435s] -- Detecting C compiler ABI info - done
+[0.435s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.435s] -- Detecting C compile features
+[0.435s] -- Detecting C compile features - done
+[0.436s] -- Detecting CXX compiler ABI info
+[0.542s] -- Detecting CXX compiler ABI info - done
+[0.556s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.557s] -- Detecting CXX compile features
+[0.557s] -- Detecting CXX compile features - done
+[0.559s] -- livox_ros_driver2 version: 1.2.4
+[0.561s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.821s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.084s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.094s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.164s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.332s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.337s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.490s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.540s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.613s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.631s] -- Looking for pthread.h
+[1.760s] -- Looking for pthread.h - found
+[1.760s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.880s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.882s] -- Found Threads: TRUE  
+[2.129s] -- Checking for module 'eigen3'
+[2.149s] --   Found eigen3, version 3.4.0
+[2.200s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[2.201s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.265s] -- Checking for module 'flann'
+[2.286s] --   Found flann, version 1.9.1
+[2.348s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[2.348s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[3.969s] -- Checking for module 'libusb-1.0'
+[3.992s] --   Found libusb-1.0, version 1.0.25
+[4.051s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[4.054s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.145s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.398s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[4.409s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.421s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.661s] -- Found Qhull version 8.0.2
+[4.902s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.140s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[5.143s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[5.144s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[5.146s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[5.147s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[5.149s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[5.150s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[5.150s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[5.152s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[5.154s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[5.155s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[5.157s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[5.159s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[5.161s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[5.162s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[5.164s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[5.166s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[5.168s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[5.170s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[5.171s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[5.173s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[5.173s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[5.175s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[5.177s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[5.179s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[5.259s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[5.261s] -- Checking for module 'apr-1'
+[5.285s] --   Found apr-1, version 1.7.0
+[5.341s] [0m/usr/include/apr-1.0[0m
+[5.341s] [0mapr-1[0m
+[5.723s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[6.076s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.556s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.599s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[6.601s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.643s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.643s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.643s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.643s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[6.687s] -- Found PythonExtra: .so  
+[6.784s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[6.819s] -- Added test 'copyright' to check source files copyright and LICENSE
+[6.826s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.828s] -- Configured cppcheck include dirs: /home/ek/robospace/src/livox_ros_driver2/3rdparty;/home/ek/robospace/src/livox_ros_driver2/src
+[6.828s] -- Configured cppcheck exclude dirs and/or files: 
+[6.834s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[6.835s] -- Configured cpplint exclude dirs and/or files: 
+[6.836s] -- Added test 'flake8' to check Python code syntax and style conventions
+[6.838s] -- Added test 'lint_cmake' to check CMake code style
+[6.839s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[6.846s] -- Added test 'uncrustify' to check C / C++ code style
+[6.846s] -- Configured uncrustify additional arguments: 
+[6.847s] -- Added test 'xmllint' to check XML markup files
+[6.850s] -- Configuring done
+[7.004s] -- Generating done
+[7.035s] -- Build files have been written to: /home/ek/robospace/build/livox_ros_driver2
+[7.062s] Invoked command in '/home/ek/robospace/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/livox_ros_driver2
+[7.065s] Invoking command in '/home/ek/robospace/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_ros_driver2 -- -j20 -l20
+[7.162s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_generator_c[0m
+[7.163s] [35m[1mConsolidate compiler generated dependencies of target livox_ros_driver2_node[0m
+[7.185s] [  7%] Built target livox_interfaces2__rosidl_generator_c
+[7.196s] [  8%] Built target livox_interfaces2__cpp
+[7.205s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_typesupport_c[0m
+[7.206s] [ 12%] Built target livox_ros_driver2_node
+[7.206s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_typesupport_fastrtps_c[0m
+[7.210s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_typesupport_introspection_c[0m
+[7.217s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_typesupport_cpp[0m
+[7.219s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_typesupport_introspection_cpp[0m
+[7.219s] [ 12%] Built target ament_cmake_python_copy_livox_ros_driver2
+[7.219s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_typesupport_fastrtps_cpp[0m
+[7.229s] [ 19%] Built target livox_interfaces2__rosidl_typesupport_c
+[7.234s] [ 26%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c
+[7.237s] [ 33%] Built target livox_interfaces2__rosidl_typesupport_introspection_c
+[7.245s] [ 40%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp
+[7.249s] [ 47%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp
+[7.251s] [ 54%] Built target livox_interfaces2__rosidl_typesupport_cpp
+[7.292s] [35m[1mConsolidate compiler generated dependencies of target livox_ros_driver2[0m
+[7.298s] [ 54%] Built target livox_interfaces2
+[7.338s] [ 56%] Built target livox_interfaces2__py
+[7.360s] [35m[1mConsolidate compiler generated dependencies of target livox_interfaces2__rosidl_generator_py[0m
+[7.384s] [ 61%] Built target livox_interfaces2__rosidl_generator_py
+[7.395s] [ 89%] Built target livox_ros_driver2
+[7.402s] [35m[1mConsolidate compiler generated dependencies of target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext[0m
+[7.403s] [35m[1mConsolidate compiler generated dependencies of target livox_ros_driver2__rosidl_typesupport_c__pyext[0m
+[7.404s] [35m[1mConsolidate compiler generated dependencies of target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext[0m
+[7.426s] [ 98%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[7.426s] [ 98%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[7.426s] [100%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[7.642s] running egg_info
+[7.643s] writing livox_ros_driver2.egg-info/PKG-INFO
+[7.643s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[7.643s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[7.647s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[7.680s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[7.723s] [100%] Built target ament_cmake_python_build_livox_ros_driver2_egg
+[7.741s] Invoked command in '/home/ek/robospace/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/livox_ros_driver2 -- -j20 -l20
+[7.745s] Invoking command in '/home/ek/robospace/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_ros_driver2
+[7.758s] -- Install configuration: ""
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/ament_index/resource_index/rosidl_interfaces/livox_ros_driver2
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.h
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.h
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.h
+[7.758s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.c
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.h
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.c
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.h
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.h
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.h
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.h
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_c__visibility_control.h
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.sh
+[7.759s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.dsv
+[7.759s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_c.h
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_c.h
+[7.760s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.c
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.c
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_cpp__visibility_control.hpp
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.hpp
+[7.761s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__traits.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__builder.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__traits.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__builder.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.hpp
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[7.762s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_cpp.hpp
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/dds_fastrtps
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_cpp.hpp
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.cpp
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so
+[7.763s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.sh
+[7.764s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.dsv
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info
+[7.764s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/SOURCES.txt
+[7.764s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/top_level.txt
+[7.764s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/dependency_links.txt
+[7.764s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/PKG-INFO
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c
+[7.764s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg_s.c
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point_s.c
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c
+[7.765s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py
+[7.765s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.823s] Listing '/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2'...
+[7.823s] Compiling '/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py'...
+[7.823s] Listing '/home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg'...
+[7.831s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.831s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.832s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.832s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so
+[7.833s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.idl
+[7.833s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.idl
+[7.833s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.msg
+[7.833s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.msg
+[7.834s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node
+[7.834s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/launch
+[7.834s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/launch/msg_MID360_launch.py
+[7.834s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/launch/msg_HAP_launch.py
+[7.834s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/launch/rviz_mixed.py
+[7.835s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/launch/rviz_HAP_launch.py
+[7.835s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/launch/rviz_MID360_launch.py
+[7.835s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/lib/liblivox_ros_driver2.so
+[7.835s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/config
+[7.835s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS2.rviz
+[7.836s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/config/HAP_config.json
+[7.836s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360_config.json
+[7.836s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/config/mixed_HAP_MID360_config.json
+[7.836s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS1.rviz
+[7.836s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/ament_index/resource_index/package_run_dependencies/livox_ros_driver2
+[7.836s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/ament_index/resource_index/parent_prefix_path/livox_ros_driver2
+[7.837s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.sh
+[7.837s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.dsv
+[7.837s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.sh
+[7.837s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.dsv
+[7.837s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.bash
+[7.837s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.sh
+[7.838s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.zsh
+[7.838s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.dsv
+[7.838s] -- Installing: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv
+[7.838s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/ament_index/resource_index/packages/livox_ros_driver2
+[7.838s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport.cmake
+[7.838s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport-noconfig.cmake
+[7.838s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport-noconfig.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cppExport.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport.cmake
+[7.839s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[7.840s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport.cmake
+[7.840s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[7.840s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport.cmake
+[7.840s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport-noconfig.cmake
+[7.840s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport.cmake
+[7.840s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport-noconfig.cmake
+[7.841s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/ament_index/resource_index/rclcpp_components/livox_ros_driver2
+[7.841s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake-extras.cmake
+[7.841s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.841s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.842s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_libraries-extras.cmake
+[7.843s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_targets-extras.cmake
+[7.843s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[7.844s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[7.844s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config.cmake
+[7.844s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config-version.cmake
+[7.844s] -- Up-to-date: /home/ek/robospace/install/livox_ros_driver2/share/livox_ros_driver2/package.xml
+[7.845s] Invoked command in '/home/ek/robospace/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/livox_ros_driver2

@@ -1,0 +1,40 @@
+[1.398s] Invoking command in '/home/ek/robospace/src/camera': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/ek/robospace/build/camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera build --build-base /home/ek/robospace/build/camera/build install --record /home/ek/robospace/build/camera/install.log --single-version-externally-managed install_data
+[2.526s] running egg_info
+[2.529s] creating ../../build/camera/camera.egg-info
+[2.535s] writing ../../build/camera/camera.egg-info/PKG-INFO
+[2.535s] writing dependency_links to ../../build/camera/camera.egg-info/dependency_links.txt
+[2.539s] writing entry points to ../../build/camera/camera.egg-info/entry_points.txt
+[2.539s] writing requirements to ../../build/camera/camera.egg-info/requires.txt
+[2.541s] writing top-level names to ../../build/camera/camera.egg-info/top_level.txt
+[2.541s] writing manifest file '../../build/camera/camera.egg-info/SOURCES.txt'
+[2.547s] reading manifest file '../../build/camera/camera.egg-info/SOURCES.txt'
+[2.550s] writing manifest file '../../build/camera/camera.egg-info/SOURCES.txt'
+[2.551s] running build
+[2.551s] running build_py
+[2.556s] creating /home/ek/robospace/build/camera/build
+[2.556s] creating /home/ek/robospace/build/camera/build/lib
+[2.557s] creating /home/ek/robospace/build/camera/build/lib/camera
+[2.557s] copying camera/__init__.py -> /home/ek/robospace/build/camera/build/lib/camera
+[2.557s] running install
+[2.561s] running install_lib
+[2.561s] creating /home/ek/robospace/install/camera/lib/python3.10/site-packages/camera
+[2.562s] copying /home/ek/robospace/build/camera/build/lib/camera/__init__.py -> /home/ek/robospace/install/camera/lib/python3.10/site-packages/camera
+[2.564s] byte-compiling /home/ek/robospace/install/camera/lib/python3.10/site-packages/camera/__init__.py to __init__.cpython-310.pyc
+[2.565s] running install_data
+[2.567s] creating /home/ek/robospace/install/camera/share/ament_index
+[2.567s] creating /home/ek/robospace/install/camera/share/ament_index/resource_index
+[2.567s] creating /home/ek/robospace/install/camera/share/ament_index/resource_index/packages
+[2.571s] copying resource/camera -> /home/ek/robospace/install/camera/share/ament_index/resource_index/packages
+[2.572s] copying package.xml -> /home/ek/robospace/install/camera/share/camera
+[2.572s] creating /home/ek/robospace/install/camera/share/camera/launch
+[2.572s] copying launch/d435i.launch.py -> /home/ek/robospace/install/camera/share/camera/launch
+[2.573s] copying launch/d435i_with_rviz.launch.py -> /home/ek/robospace/install/camera/share/camera/launch
+[2.573s] creating /home/ek/robospace/install/camera/share/camera/config
+[2.573s] copying config/d435i.yaml -> /home/ek/robospace/install/camera/share/camera/config
+[2.573s] creating /home/ek/robospace/install/camera/share/camera/rviz
+[2.574s] copying rviz/d435i.rviz -> /home/ek/robospace/install/camera/share/camera/rviz
+[2.575s] running install_egg_info
+[2.585s] Copying ../../build/camera/camera.egg-info to /home/ek/robospace/install/camera/lib/python3.10/site-packages/camera-0.0.1-py3.10.egg-info
+[2.586s] running install_scripts
+[2.705s] writing list of installed files to '/home/ek/robospace/build/camera/install.log'
+[2.844s] Invoked command in '/home/ek/robospace/src/camera' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/ek/robospace/build/camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ek/robospace/install/camera/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera build --build-base /home/ek/robospace/build/camera/build install --record /home/ek/robospace/build/camera/install.log --single-version-externally-managed install_data

@@ -1,0 +1,143 @@
+[0.019s] Invoking command in '/home/ek/robospace/build/localizer': AMENT_PREFIX_PATH=/home/ek/robospace/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/localizer -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/localizer
+[0.111s] -- The C compiler identification is GNU 11.4.0
+[0.197s] -- The CXX compiler identification is GNU 11.4.0
+[0.209s] -- Detecting C compiler ABI info
+[0.321s] -- Detecting C compiler ABI info - done
+[0.333s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.334s] -- Detecting C compile features
+[0.335s] -- Detecting C compile features - done
+[0.339s] -- Detecting CXX compiler ABI info
+[0.475s] -- Detecting CXX compiler ABI info - done
+[0.487s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.487s] -- Detecting CXX compile features
+[0.488s] -- Detecting CXX compile features - done
+[0.492s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.734s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.874s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.929s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.938s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.950s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.969s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.994s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.035s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.088s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.124s] -- Found message_filters: 4.3.11 (/opt/ros/humble/share/message_filters/cmake)
+[1.187s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.191s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.328s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.378s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.458s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.472s] -- Looking for pthread.h
+[1.584s] -- Looking for pthread.h - found
+[1.585s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.697s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.699s] -- Found Threads: TRUE  
+[1.763s] -- Found tf2_ros: 0.25.17 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.915s] -- Found interface: 0.0.0 (/home/ek/robospace/install/interface/share/interface/cmake)
+[1.935s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[1.988s] -- Checking for module 'eigen3'
+[2.009s] --   Found eigen3, version 3.4.0
+[2.062s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[2.063s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.122s] -- Checking for module 'flann'
+[2.143s] --   Found flann, version 1.9.1
+[2.207s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[2.207s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[3.683s] -- Checking for module 'libusb-1.0'
+[3.710s] --   Found libusb-1.0, version 1.0.25
+[3.788s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[3.790s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.899s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.167s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[4.178s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.188s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.425s] -- Found Qhull version 8.0.2
+[4.666s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.910s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[4.912s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[4.914s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[4.915s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[4.917s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[4.918s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[4.919s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[4.919s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[4.921s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[4.923s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[4.924s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[4.926s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[4.928s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[4.929s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[4.931s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[4.933s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[4.935s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[4.936s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[4.938s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[4.939s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[4.941s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[4.941s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[4.942s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[4.944s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[4.945s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[4.959s] [33mCMake Warning (dev) at CMakeLists.txt:28 (find_package):
+[4.959s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[4.959s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[4.959s]   command to set the policy and suppress this warning.
+[4.959s] 
+[4.959s]   CMake variable PCL_ROOT is set to:
+[4.959s] 
+[4.960s]     /usr
+[4.960s] 
+[4.960s]   For compatibility, CMake is ignoring the variable.
+[4.960s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.960s] [0m
+[4.990s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.118s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.118s] -- Configured cppcheck include dirs: 
+[5.118s] -- Configured cppcheck exclude dirs and/or files: 
+[5.119s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.119s] -- Added test 'lint_cmake' to check CMake code style
+[5.120s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.122s] -- Added test 'uncrustify' to check C / C++ code style
+[5.122s] -- Configured uncrustify additional arguments: 
+[5.122s] -- Added test 'xmllint' to check XML markup files
+[5.124s] -- Configuring done
+[5.174s] -- Generating done
+[5.177s] [33mCMake Warning:
+[5.177s]   Manually-specified variables were not used by the project:
+[5.177s] 
+[5.177s]     HUMBLE_ROS
+[5.177s]     PYTHON_EXECUTABLE
+[5.177s]     ROS_EDITION
+[5.177s] 
+[5.177s] [0m
+[5.189s] -- Build files have been written to: /home/ek/robospace/build/localizer
+[5.215s] Invoked command in '/home/ek/robospace/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake /home/ek/robospace/src/FASTLIO2_ROS2/localizer -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/ek/robospace/install/localizer
+[5.219s] Invoking command in '/home/ek/robospace/build/localizer': AMENT_PREFIX_PATH=/home/ek/robospace/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/localizer -- -j20 -l20
+[5.294s] [35m[1mConsolidate compiler generated dependencies of target localizer_node[0m
+[5.362s] [100%] Built target localizer_node
+[5.379s] Invoked command in '/home/ek/robospace/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --build /home/ek/robospace/build/localizer -- -j20 -l20
+[5.383s] Invoking command in '/home/ek/robospace/build/localizer': AMENT_PREFIX_PATH=/home/ek/robospace/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/localizer
+[5.394s] -- Install configuration: "Release"
+[5.394s] -- Up-to-date: /home/ek/robospace/install/localizer/lib/localizer/localizer_node
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/launch
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/launch/localizer_launch.py
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/config
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/config/localizer.yaml
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/rviz
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/rviz/localizer.rviz
+[5.395s] -- Up-to-date: /home/ek/robospace/install/localizer/share/ament_index/resource_index/package_run_dependencies/localizer
+[5.395s] -- Installing: /home/ek/robospace/install/localizer/share/ament_index/resource_index/parent_prefix_path/localizer
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/environment/ament_prefix_path.sh
+[5.396s] -- Installing: /home/ek/robospace/install/localizer/share/localizer/environment/ament_prefix_path.dsv
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/environment/path.sh
+[5.396s] -- Installing: /home/ek/robospace/install/localizer/share/localizer/environment/path.dsv
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/local_setup.bash
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/local_setup.sh
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/local_setup.zsh
+[5.396s] -- Installing: /home/ek/robospace/install/localizer/share/localizer/local_setup.dsv
+[5.396s] -- Installing: /home/ek/robospace/install/localizer/share/localizer/package.dsv
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/ament_index/resource_index/packages/localizer
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/cmake/localizerConfig.cmake
+[5.396s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/cmake/localizerConfig-version.cmake
+[5.397s] -- Up-to-date: /home/ek/robospace/install/localizer/share/localizer/package.xml
+[5.398s] Invoked command in '/home/ek/robospace/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/ek/robospace/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ek/robospace/install/interface:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/ek/robospace/install/interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32 PYTHONPATH=/home/ek/robospace/install/interface/local/lib/python3.10/dist-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/cmake --install /home/ek/robospace/build/localizer

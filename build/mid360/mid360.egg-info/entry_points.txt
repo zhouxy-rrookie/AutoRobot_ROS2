@@ -1,0 +1,4 @@
+[console_scripts]
+mid360_global_pose_cli = mid360.global_pose_cli:main
+mid360_relocalization = mid360.relocalization_node:main
+

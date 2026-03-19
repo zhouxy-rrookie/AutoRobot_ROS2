@@ -1,0 +1,63 @@
+from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration
+from launch_ros.actions import Node
+
+
+def generate_launch_description():
+    return LaunchDescription([
+        DeclareLaunchArgument('map_path', default_value=''),
+        DeclareLaunchArgument('scan_topic', default_value='/world_cloud'),
+        DeclareLaunchArgument('initial_pose_topic', default_value='/initialpose'),
+        DeclareLaunchArgument('service_name', default_value='relocalize'),
+        DeclareLaunchArgument('pose_topic', default_value='relocalized_pose'),
+        DeclareLaunchArgument('global_pose_topic', default_value='global_pose'),
+        DeclareLaunchArgument('map_frame', default_value='map'),
+        DeclareLaunchArgument('odom_frame', default_value='odom'),
+        DeclareLaunchArgument('lidar_frame', default_value='mid360_frame'),
+        DeclareLaunchArgument('odom_topic', default_value='/lio_odom'),
+        DeclareLaunchArgument('publish_tf', default_value='true'),
+        DeclareLaunchArgument('tf_rate_hz', default_value='5.0'),
+        DeclareLaunchArgument('map_voxel_size', default_value='0.4'),
+        DeclareLaunchArgument('scan_voxel_size', default_value='0.2'),
+        DeclareLaunchArgument('max_map_points', default_value='30000'),
+        DeclareLaunchArgument('max_scan_points', default_value='6000'),
+        DeclareLaunchArgument('map_crop_radius', default_value='25.0'),
+        DeclareLaunchArgument('max_iterations', default_value='20'),
+        DeclareLaunchArgument('max_correspondence_distance', default_value='1.5'),
+        DeclareLaunchArgument('translation_epsilon', default_value='0.02'),
+        DeclareLaunchArgument('rotation_epsilon', default_value='0.01'),
+        DeclareLaunchArgument('fitness_threshold', default_value='0.35'),
+        DeclareLaunchArgument('guess_timeout_sec', default_value='60.0'),
+        Node(
+            package='mid360',
+            executable='mid360_relocalization',
+            name='mid360_relocalization',
+            output='screen',
+            parameters=[{
+                'map_path': LaunchConfiguration('map_path'),
+                'scan_topic': LaunchConfiguration('scan_topic'),
+                'initial_pose_topic': LaunchConfiguration('initial_pose_topic'),
+                'service_name': LaunchConfiguration('service_name'),
+                'pose_topic': LaunchConfiguration('pose_topic'),
+                'global_pose_topic': LaunchConfiguration('global_pose_topic'),
+                'map_frame': LaunchConfiguration('map_frame'),
+                'odom_frame': LaunchConfiguration('odom_frame'),
+                'lidar_frame': LaunchConfiguration('lidar_frame'),
+                'odom_topic': LaunchConfiguration('odom_topic'),
+                'publish_tf': LaunchConfiguration('publish_tf'),
+                'tf_rate_hz': LaunchConfiguration('tf_rate_hz'),
+                'map_voxel_size': LaunchConfiguration('map_voxel_size'),
+                'scan_voxel_size': LaunchConfiguration('scan_voxel_size'),
+                'max_map_points': LaunchConfiguration('max_map_points'),
+                'max_scan_points': LaunchConfiguration('max_scan_points'),
+                'map_crop_radius': LaunchConfiguration('map_crop_radius'),
+                'max_iterations': LaunchConfiguration('max_iterations'),
+                'max_correspondence_distance': LaunchConfiguration('max_correspondence_distance'),
+                'translation_epsilon': LaunchConfiguration('translation_epsilon'),
+                'rotation_epsilon': LaunchConfiguration('rotation_epsilon'),
+                'fitness_threshold': LaunchConfiguration('fitness_threshold'),
+                'guess_timeout_sec': LaunchConfiguration('guess_timeout_sec'),
+            }],
+        ),
+    ])
